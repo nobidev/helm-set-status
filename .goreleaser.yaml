@@ -1,0 +1,11 @@
+version: 2
+builds:
+  - id: helm-set-status
+    main: ./cmd/helm-set-status/
+    binary: helm-set-status
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - linux
+    goarch:
+      - amd64
